@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Briefly. One page before you meet, with each line checked against its source" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, 'Nirmala UI', sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f9fd"/><stop offset="1" stop-color="#dde9f8"/></linearGradient></defs>
+<rect x="0" y="0" width="1280" height="360" rx="22" fill="url(#g)" />
+<g transform="translate(60 50) scale(0.59)"><rect x="0" y="0" width="440" height="440" rx="52" fill="#e2ecf9" />
+<rect x="98" y="52" width="244" height="336" rx="20" fill="#ffffff" /><rect x="126" y="82" width="130" height="24" rx="8" fill="#1f6fd1" /><circle cx="144" cy="152" r="16" fill="#2fbf71" /><path d="M137 152 l5 5 l9 -10" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><rect x="176" y="143" width="138" height="18" rx="9" fill="#a0b8d5" /><circle cx="144" cy="202" r="16" fill="#2fbf71" /><path d="M137 202 l5 5 l9 -10" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><rect x="176" y="193" width="112" height="18" rx="9" fill="#a0b8d5" /><circle cx="144" cy="252" r="16" fill="#2fbf71" /><path d="M137 252 l5 5 l9 -10" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><rect x="176" y="243" width="130" height="18" rx="9" fill="#a0b8d5" /><circle cx="144" cy="302" r="16" fill="#f5b52e" /><rect x="136" y="299" width="16" height="6" rx="3" fill="#fff" /><rect x="176" y="293" width="92" height="18" rx="9" fill="#a0b8d5" /><circle cx="318" cy="336" r="48" fill="#e2ecf9" /><circle cx="318" cy="336" r="38" fill="none" stroke="#134a94" stroke-width="14"/><path d="M346 366 L376 398" fill="none" stroke="#134a94" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<rect x="372" y="73" width="64" height="7" rx="3.5" fill="#1f6fd1" />
+<text x="372" y="167" font-size="76" font-weight="700" fill="#16202e">Briefly</text>
+<text x="372" y="232" font-size="31" fill="#43505f">One page before you meet, with</text>
+<text x="372" y="273" font-size="31" fill="#43505f">each line checked against its source</text>
+</svg>

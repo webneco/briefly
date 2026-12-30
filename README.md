@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/banner-dark.svg">
+  <img src="docs/img/banner-light.svg" alt="Briefly. One page before you meet, with each line checked against its source." width="100%">
+</picture>
+
 # Briefly
 
 A pre-meeting briefing agent built on [Tavily](https://tavily.com). Give it a company or a person and a meeting date. It researches the last 30 days and returns a one-page brief in which every line has been checked against the page it cites.
@@ -245,3 +250,7 @@ The code, tests, fixtures and documentation in this repository were written with
 ## Licence
 
 Apache-2.0.
+
+---
+
+If Briefly is useful to you, please give this repo a star. It helps other people find it.
